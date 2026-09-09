@@ -4,13 +4,17 @@ Vertical asymptotes come about because of domain restrictions. Not all domain re
 Because of this fact, we can find vertical asymptotes by solving for the domain restriction of a function and observing/determining its behavior as the function approaches the restriction. That is the process we used when first defining an asymptote in the previous section (plugging numbers closer and closer to $0$ and seeing what happens).
 
 Let's try this on a practice problem.
-\begin{problem}
-    For the function, $f$, defined below, find it's vertical asymptotes.
+\begin{problem}[%
+        title={Problem: Breaking the Function},
+        nameref={Breaking the Function},
+        label={problem:FunctionBreaking}%
+    ]
+    For the function $f$ defined below, find its vertical asymptotes.
     \[
         f(x) = \frac{1}{(x - 1)(x + 3)}
     \]
 \end{problem}
-This problem can be a little tricky, but you can solve it by remembering how to find the domain restriction of a function (dicussed in the earlier section). Read ahead to the solution when you're done or get stuck.
+This problem can be a little tricky, but you can solve it by remembering how to find the domain restriction of a function (discussed in the earlier section). Read ahead to the solution when you're done or get stuck.
 
 \begin{solution}
     To find the domain restriction of a function, we need to see if there's anything that could potentially "break" the function. In this case, we see that we have a fraction. That means we can break the function by making the denominator equal to $0$. To see what values of $x$ make the denominator equal to $0$, we can set it equal to $0$ and solve for $x$.
@@ -55,7 +59,7 @@ This problem can be a little tricky, but you can solve it by remembering how to 
 \end{solution}
 
 \begin{problem}
-    For the function, $g$, define below, find it's vertical asymptotes.
+    For the function, $g$, defined below, find it's vertical asymptotes.
     \[
         g(x) = \frac{3}{x^2 + 1}
     \]
@@ -70,7 +74,14 @@ Give it a shot. When you're done or get stuck, read ahead to the solution.
     \[
         0 - 4(1)(1) = -4
     \]
-    This means that there are no real solutions to this quadratic. When the denominator set equal to $0$ has no real solutions, it means the function has no vertical asymptotes.
+    We can also see this by solving the equation for $x$.
+    \begin{align*}
+        x^2 &= -1 \\
+        x &= \pm\sqrt{-1}
+    \end{align*}
+    There cannot be a negative under the radical.
+
+    Both observations (with the discriminant and solving for $x$) shows us that there are no real solutions to this quadratic. When the denominator set equal to $0$ has no real solutions, it means the function has no vertical asymptotes.
 
     \begin{center}
         \begin{tikzpicture}

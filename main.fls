@@ -101,6 +101,8 @@ INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption3.st
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption3.sty
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\tex\latex\wrapfig\wrapfig.sty
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\tex\latex\wrapfig\wrapfig.sty
+INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\tex\latex\tools\xr.sty
+INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\tex\latex\tools\xr.sty
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\tex\latex\fvextra\fvextra.sty
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\tex\latex\fvextra\fvextra.sty
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\tex\latex\fancyvrb\fancyvrb.sty
@@ -364,13 +366,13 @@ INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\sym
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm5.tfm
+INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmsl10.tfm
 OUTPUT main.toc
 INPUT .\Misc\introduction.tex
 INPUT .\Misc\introduction.tex
 INPUT .\Misc\introduction.tex
 INPUT .\Misc\introduction.tex
 INPUT Misc\introduction.tex
-INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmsl10.tfm
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr12.tfm
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx12.tfm
 INPUT .\Misc\diagnostic.tex
@@ -394,9 +396,6 @@ INPUT .\functions\domainAndRange.tex
 INPUT .\functions\domainAndRange.tex
 INPUT .\functions\domainAndRange.tex
 INPUT functions\domainAndRange.tex
-INPUT .\functions\Asymptotes\Asymptotes.tex
-INPUT .\functions\Asymptotes\Asymptotes.tex
-INPUT functions\Asymptotes\Asymptotes.tex
 INPUT .\functions\Asymptotes\Asymp.tex
 INPUT .\functions\Asymptotes\Asymp.tex
 INPUT .\functions\Asymptotes\Asymp.tex
@@ -418,9 +417,6 @@ INPUT .\functions\Asymptotes\PAsymp.tex
 INPUT .\functions\Asymptotes\PAsymp.tex
 INPUT functions\Asymptotes\PAsymp.tex
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbxti10.tfm
-INPUT .\functions\Transformations\transformations.tex
-INPUT .\functions\Transformations\transformations.tex
-INPUT functions\Transformations\transformations.tex
 INPUT .\functions\Transformations\01_transIntro.tex
 INPUT .\functions\Transformations\01_transIntro.tex
 INPUT .\functions\Transformations\01_transIntro.tex
@@ -459,27 +455,24 @@ INPUT functions\Transformations\07_HReflect.tex
 INPUT .\functions\Transformations\08_transPractice.tex
 INPUT .\functions\Transformations\08_transPractice.tex
 INPUT functions\Transformations\08_transPractice.tex
-INPUT .\functions\Function Composition\functionComposition.tex
-INPUT .\functions\Function Composition\functionComposition.tex
-INPUT functions\Function Composition\functionComposition.tex
-INPUT .\functions\Function Composition\01_compositionIntro.tex
-INPUT .\functions\Function Composition\01_compositionIntro.tex
-INPUT functions\Function Composition\01_compositionIntro.tex
-INPUT .\functions\Function Composition\02_funcAddition.tex
-INPUT .\functions\Function Composition\02_funcAddition.tex
-INPUT functions\Function Composition\02_funcAddition.tex
-INPUT .\functions\Function Composition\03_funcSubtraction.tex
-INPUT .\functions\Function Composition\03_funcSubtraction.tex
-INPUT functions\Function Composition\03_funcSubtraction.tex
-INPUT .\functions\Function Composition\04_funcMultiplication.tex
-INPUT .\functions\Function Composition\04_funcMultiplication.tex
-INPUT functions\Function Composition\04_funcMultiplication.tex
-INPUT .\functions\Function Composition\05_funcDivision.tex
-INPUT .\functions\Function Composition\05_funcDivision.tex
-INPUT functions\Function Composition\05_funcDivision.tex
-INPUT .\functions\Function Composition\06_compositionPractice.tex
-INPUT .\functions\Function Composition\06_compositionPractice.tex
-INPUT functions\Function Composition\06_compositionPractice.tex
+INPUT .\functions\Function Arithmetic\01_compositionIntro.tex
+INPUT .\functions\Function Arithmetic\01_compositionIntro.tex
+INPUT functions\Function Arithmetic\01_compositionIntro.tex
+INPUT .\functions\Function Arithmetic\02_funcAddition.tex
+INPUT .\functions\Function Arithmetic\02_funcAddition.tex
+INPUT functions\Function Arithmetic\02_funcAddition.tex
+INPUT .\functions\Function Arithmetic\03_funcSubtraction.tex
+INPUT .\functions\Function Arithmetic\03_funcSubtraction.tex
+INPUT functions\Function Arithmetic\03_funcSubtraction.tex
+INPUT .\functions\Function Arithmetic\04_funcMultiplication.tex
+INPUT .\functions\Function Arithmetic\04_funcMultiplication.tex
+INPUT functions\Function Arithmetic\04_funcMultiplication.tex
+INPUT .\functions\Function Arithmetic\05_funcDivision.tex
+INPUT .\functions\Function Arithmetic\05_funcDivision.tex
+INPUT functions\Function Arithmetic\05_funcDivision.tex
+INPUT .\functions\Function Arithmetic\06_compositionPractice.tex
+INPUT .\functions\Function Arithmetic\06_compositionPractice.tex
+INPUT functions\Function Arithmetic\06_compositionPractice.tex
 INPUT .\functions\Composite Functions\01_Composite_Functions.tex
 INPUT .\functions\Composite Functions\01_Composite_Functions.tex
 INPUT functions\Composite Functions\01_Composite_Functions.tex
@@ -492,9 +485,6 @@ INPUT functions\Piecewise Functions\01_Piecewise_Intro.tex
 INPUT .\trig\TrigIntro.tex
 INPUT .\trig\TrigIntro.tex
 INPUT trig\TrigIntro.tex
-INPUT .\trig\Radians\RadiansAndDegrees.tex
-INPUT .\trig\Radians\RadiansAndDegrees.tex
-INPUT trig\Radians\RadiansAndDegrees.tex
 INPUT .\trig\Radians\introducingRadians.tex
 INPUT .\trig\Radians\introducingRadians.tex
 INPUT trig\Radians\introducingRadians.tex
@@ -504,18 +494,12 @@ INPUT trig\Radians\Radian As A Unit Of Measurement.tex
 INPUT .\trig\Radians\DegToRadConversion.tex
 INPUT .\trig\Radians\DegToRadConversion.tex
 INPUT trig\Radians\DegToRadConversion.tex
-INPUT .\trig\BasicTrig\BasicTrig.tex
-INPUT .\trig\BasicTrig\BasicTrig.tex
-INPUT trig\BasicTrig\BasicTrig.tex
 INPUT .\trig\BasicTrig\01_intro_sine_cosine.tex
 INPUT .\trig\BasicTrig\01_intro_sine_cosine.tex
 INPUT trig\BasicTrig\01_intro_sine_cosine.tex
 INPUT .\trig\BasicTrig\02_tangent.tex
 INPUT .\trig\BasicTrig\02_tangent.tex
 INPUT trig\BasicTrig\02_tangent.tex
-INPUT .\trig\Properties Of Trigs\properties_total.tex
-INPUT .\trig\Properties Of Trigs\properties_total.tex
-INPUT trig\Properties Of Trigs\properties_total.tex
 INPUT .\trig\Properties Of Trigs\01_sine_cosine_properties.tex
 INPUT .\trig\Properties Of Trigs\01_sine_cosine_properties.tex
 INPUT trig\Properties Of Trigs\01_sine_cosine_properties.tex
@@ -537,6 +521,39 @@ INPUT trig\Special Triangles\Special Triangles.tex
 INPUT .\trig\Unit Circle\Unit Circle.tex
 INPUT .\trig\Unit Circle\Unit Circle.tex
 INPUT trig\Unit Circle\Unit Circle.tex
+INPUT .\trig\Unit Circle\01_Introduction.tex
+INPUT .\trig\Unit Circle\01_Introduction.tex
+INPUT trig\Unit Circle\01_Introduction.tex
+INPUT .\trig\Unit Circle\02_Unit_Circle_Defined.tex
+INPUT .\trig\Unit Circle\02_Unit_Circle_Defined.tex
+INPUT trig\Unit Circle\02_Unit_Circle_Defined.tex
+INPUT .\trig\Unit Circle\03_Special_Triangles.tex
+INPUT .\trig\Unit Circle\03_Special_Triangles.tex
+INPUT trig\Unit Circle\03_Special_Triangles.tex
+INPUT .\trig\Unit Circle\04_Memorizing_Circle.tex
+INPUT .\trig\Unit Circle\04_Memorizing_Circle.tex
+INPUT trig\Unit Circle\04_Memorizing_Circle.tex
+INPUT .\trig\Unit Circle\05_Neg_Angs_and_Conversions.tex
+INPUT .\trig\Unit Circle\05_Neg_Angs_and_Conversions.tex
+INPUT trig\Unit Circle\05_Neg_Angs_and_Conversions.tex
+INPUT .\trig\Unit Circle\06_Connection_To_Trig_Funcs.tex
+INPUT .\trig\Unit Circle\06_Connection_To_Trig_Funcs.tex
+INPUT trig\Unit Circle\06_Connection_To_Trig_Funcs.tex
+INPUT .\trig\Reciprocal Functions\recip_funcs.tex
+INPUT .\trig\Reciprocal Functions\recip_funcs.tex
+INPUT trig\Reciprocal Functions\recip_funcs.tex
+INPUT .\trig\Reciprocal Functions\01_introduction.tex
+INPUT .\trig\Reciprocal Functions\01_introduction.tex
+INPUT trig\Reciprocal Functions\01_introduction.tex
+INPUT .\trig\Reciprocal Functions\02_cosecant.tex
+INPUT .\trig\Reciprocal Functions\02_cosecant.tex
+INPUT trig\Reciprocal Functions\02_cosecant.tex
+INPUT .\trig\Reciprocal Functions\03_secant.tex
+INPUT .\trig\Reciprocal Functions\03_secant.tex
+INPUT trig\Reciprocal Functions\03_secant.tex
+INPUT .\trig\Reciprocal Functions\04_cotangent.tex
+INPUT .\trig\Reciprocal Functions\04_cotangent.tex
+INPUT trig\Reciprocal Functions\04_cotangent.tex
 INPUT main.aux
 INPUT .\main.out
 INPUT .\main.out
@@ -552,6 +569,8 @@ INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\c
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmex10.pfb
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi10.pfb
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi10.pfb
+INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi12.pfb
+INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi12.pfb
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi5.pfb
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi5.pfb
 INPUT C:\Users\thebe\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi6.pfb

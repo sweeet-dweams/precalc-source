@@ -1,0 +1,122 @@
+\clearpage\section{The Cosecant Function}
+The cosecant function is the reciprocal of the sine function. Let's look at the graph of the cosecant function in the domain $x \in [-2\pi, 2\pi]$.
+\begin{center}
+        \begin{tikzpicture}
+                \begin{axis} [%
+                        grid = both, axis lines = middle,
+                        xmin = -2 * pi - 0.1, xmax = 2 * pi + 0.1,
+                        ymin = -3, ymax = 3,
+                        restrict y to domain = -100:100,
+                        xtick = {
+                                -2 * pi, -1 * pi, 0,
+                                pi, 2 * pi%
+                        },
+                        xticklabels = {
+                                $-2\pi$, $-\pi$, $0$,
+                                $\pi$, $2\pi$%
+                        },
+                        ytick distance = 1%
+                ]
+                \addplot[blue, thick, domain={-2*pi+0.05}:{-pi-0.05}] {1/sin(deg(x))};
+                \addplot[blue, thick, domain={-pi+0.05}:{-0.05}]      {1/sin(deg(x))};
+                \addplot[blue, thick, domain={0.05}:{pi-0.05}]        {1/sin(deg(x))};
+                \addplot[blue, thick, domain={pi+0.05}:{2*pi-0.05}]   {1/sin(deg(x))};
+                \end{axis}
+        \end{tikzpicture}
+\end{center}
+
+\subsection{Domain of the Cosecant Function}
+The easiest way to understand the domain and range of the cosecant function is to write it as the reciprocal of the sine function, make some guesses, and plug some numbers in.
+
+Given the function below, what are some possible domain restrictions?
+\[
+        \csc(x) = \frac{1}{\sin(x)}
+\]
+Recall in the asymptote chapter of the text that finding domain restrictions involves finding values of $x$ that "break" the function (\nameref{problem:FunctionBreaking}). The only way to break this particular one is to make the denominator equal to $0$.
+
+Also recall that the sine function is $0$ when $x = n\pi$ (\nameref{section:SineFunction}).
+
+With this information, we can piece together that $x$ values of $n\pi$ must be domain restrictions. Testing this with an example value, like $\pi$, reveals this is the case.
+\[
+        \csc(\pi) = \frac{1}{\sin(\pi)} = \frac{1}{0}
+\]
+\subsection{Range of the Cosecant Function}
+Next, we can look for any significant figures, like a minimum or maximum value. For the sine function, the minimum value is $-1$ and the maximum value is $1$. We can see what happens to the reciprocal function when we plug those values in.
+\begin{align*}
+        \csc\left(\frac{\pi}{2}\right) &= \frac{1}{\sin\left(\frac{\pi}{2}\right)} = \frac{1}{1} = 1 \\
+        \csc\left(\frac{3\pi}{2}\right) &= \frac{1}{\sin\left(\frac{3\pi}{2}\right)} = \frac{1}{-1} = -1
+\end{align*}
+
+Conceptually, when a number in the denominator is in the interval $(-1, 1)$, the resulting value increases. This is why $1$ divided by $0.5$ becomes $2$.
+
+Conversely, if the number in the denominator is less than $-1$ or greater than $1$, the resulting value decreases. That is why $1$ divided by $2$ gives $0.5$.
+
+Since we have established that the sine function cannot be greater than $1$ or less than $-1$, and the sine function is in the denominator of the cosecant function, we have shown that the cosecant function can never have values in the interval $(-1, 1)$.
+
+With this discovery, we have also found the vertices for each of the curved shapes that alternate between concave up and concave down, those being $\left(\frac{\pi}{2} + n\pi, (-1)^n\right)$. The $(-1)^n$ simply alternates between $1$ and $-1$.
+
+(Remember from \nameref{chapter:BasicTrig} that $2n + 1$ is used to represent odd numbers and $\frac{\pi(2n + 1)}{2}$ represents all odd multiples of $\frac{\pi}{2}$).
+
+\subsection{Asymptotes of the Cosecant}
+Since we have found the domain of the cosecant function, we can observe the behavior at the edges of the domain to determine whether a vertical asymptote exists. Additionally, we can analyze the end behavior of the function to determine if any horizontal asymptotes exist. I'll tackle the vertical asymptotes first.
+
+We previously found that the domain of the cosecant function is all real numbers except for those at $n\pi$ ($\{x \in \mathbb{R} \mid x \neq n\pi \text{ for all } n \in \mathbb{Z}\}$). An example of a domain restriction is $x = \pi$. To test the behavior, we can plug $\pi - 0.0001$ and see what we get (this is exactly what we did in the \nameref{section:Asymptotes} chapter).
+
+\begin{align*}
+        \csc(\pi - 0.1) &= \frac{1}{\sin(\pi - 0.1)} \approx \frac{1}{0.09983342} \approx 10.01668613 \\
+        \csc(\pi - 0.01) &= \frac{1}{\sin(\pi - 0.01)} \approx \frac{1}{0.00999983} \approx 100.0016667 \\
+        \csc(\pi - 0.001) &= \frac{1}{\sin(\pi - 0.001)} \approx \frac{1}{0.00099999} \approx 1000.000167 \\
+        \csc(\pi - 0.0001) &= \frac{1}{\sin(\pi - 0.0001)} \approx \frac{1}{0.00009999} \approx 10001.0001
+\end{align*}
+
+We can see that the function approaches infinity as we approach $\pi$. However, looking at the graph of the function, we can see that are concave down sections that go in the negative $y$ direction. Let's check domain boundary for one of those, too.
+\begin{align*}
+        \csc(\pi + 0.1) &= \frac{1}{\sin(\pi + 0.1)} \approx -\frac{1}{0.09983342} \approx -10.01668613 \\
+        \csc(\pi + 0.01) &= \frac{1}{\sin(\pi + 0.01)} \approx -\frac{1}{0.00999983} \approx -100.0016667 \\
+        \csc(\pi + 0.001) &= \frac{1}{\sin(\pi + 0.001)} \approx -\frac{1}{0.00099999} \approx -1000.000167 \\
+        \csc(\pi + 0.0001) &= \frac{1}{\sin(\pi + 0.0001)} \approx -\frac{1}{0.00009999} \approx -10000.00002
+\end{align*}
+
+As is the case in the positive direction, the negative direction also shoots out to infinity. We can also assume that this pattern continues through the function because the sine function is a wave that smoothly transitions between $1$ and $-1$ for all values of $x$.
+
+This tells us that the function has vertical asymptotes where the domain is restricted, that being $x = n\pi$.
+
+Since we know that the cosecant function will continue oscillating between those upward and downward curves, we can confidently conclude that there are no horizontal asymptotes.
+
+\subsection{Period and Frequency of the Cosecant Function}
+A new function means another opportunity to apply what you've learned. Let's do a practice problem.
+\begin{problem}
+        What is the period and frequency of the cosecant $\csc(x)$ function?
+\end{problem}
+First, try not to lock back at the definitions of period and frequency. If you're having trouble remembering what they are and how to find them (or if you skipped ahead), feel free to go back and read those sections and try the question again.
+
+Whenever you're ready, continue to the solution.
+
+\begin{solution}
+        Recall that a period is the distance it takes for a trigonometric function to complete one cycle, where one cycle returns the function to the same y-value and direction.
+        
+        Looking back at the graph of $\csc(x)$, the graph starts with a parabola-like shape that opens upward in the interval $x \in (-2\pi, -\pi)$. Let's focus on the left-most point of this shape: $x = -2\pi$.
+
+        Now, let's look for the very next occurrence of an upward opening parabola-like shape on the graph. This happens in the interval $x \in (0, \pi)$. Taking the left-most point gives us $x = 0$.
+
+        To find the period, we just need to know the distance between $x = -2\pi$ and $x = 0$. That distance, of course, is $2\pi$ ($|-2\pi - 0| = 2\pi$).
+
+        Therefore, the period of the cosecant function is $2\pi$, just like the sine function.
+
+        Now, recall that the frequency of a function is the reciprocal of its period. If we know that the period of the cosecant function is $2\pi$, then we can find its frequency by taking the reciprocal of $2\pi$. That gives $\frac{1}{2\pi}$.
+
+        With that, we have our answers:
+        \begin{itemize}
+                \item Period $=2\pi$
+                \item Frequency $=\dfrac{1}{2\pi}$ 
+        \end{itemize}
+\end{solution}
+Before I continue to the next function, I'll explicitly define this one.
+
+\begin{definition}
+        The cosecant function is defined as the reciprocal of the sine function:
+        \[
+                \csc(x) = \frac{1}{\sin(x)} \text{.}
+        \]
+        Like the sine function, the cosecant function has a period of $2\pi$ and a frequency of $\frac{1}{2\pi}$. However, the cosecant function has a domain of $x \in (-\infty, \infty), x \neq n\pi$ and a range of $y \in (-\infty, -1] \cup [1, \infty)$.
+\end{definition}

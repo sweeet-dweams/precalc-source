@@ -1,4 +1,7 @@
-% Problem environment – no number, no optional argument
+\newcounter{problem}                     % create the counter
+% optional: reset counter each section
+% \newcounter{problem}[section]          % uncomment if desired
+
 \newtcolorbox{problem}[1][]{
     breakable,
     enhanced,
@@ -6,7 +9,8 @@
     colback=gray!20,
     sharp corners,
     fonttitle=\bfseries,
-    title=Problem,
+    title={Problem},         % default title with number
+    code={\refstepcounter{problem}},     % step counter at start of box
     before skip=10pt,
     after skip=10pt,
     #1

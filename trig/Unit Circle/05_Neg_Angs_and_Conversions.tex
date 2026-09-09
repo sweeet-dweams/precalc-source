@@ -1,0 +1,185 @@
+\clearpage\section{Negative Angles}
+As strange as it sounds, negative angles actually \textit{are} a thing. They're also easy to learn and memorize because the unit circle of negative angles is identical to the circle with positive angles.
+
+Both start at the positive $x$-axis, but negative angles rotate in the clockwise direction instead of the counter-clockwise direction. To better illustrate, below is the unit circle with negative angles.
+\begin{center}
+        \begin{minipage}[c]{0.45\linewidth}
+                \begin{tikzpicture}
+                        \begin{axis} [
+                                xmin = -1.5, xmax = 1.5,
+                                ymin = -1.5, ymax = 1.5,
+                                height = 7cm, width = 7cm,
+                                axis lines = middle,
+                                xtick = {
+                                -1, -0.5, 0, 0.5, 1
+                                },
+                                xticklabels = {
+                                $-1$, $-\frac{1}{2}$, $0$, $\frac{1}{2}$, $1$%
+                                },
+                                ytick = {
+                                -1, -0.5, 0, 0.5, 1
+                                },
+                                yticklabels = {
+                                $-1$, $-\frac{1}{2}$, $0$, $\frac{1}{2}$, $1$%
+                                }%
+                        ]
+                                \draw[color = black, thick] (0,0) circle (1); %Circle
+                                \draw[color=blue, thick] ({-sqrt(3) / 2}, {-1/2}) -- ({sqrt(3) / 2}, {1/2}); % pi/6
+                                \draw[color=blue, thick] ({-sqrt(3) / 2}, {1/2}) -- ({sqrt(3) / 2}, {-1/2}); % -pi/6
+                                %
+                                \draw[color=blue,thick] ({-sqrt(2)/2}, {-sqrt(2)/2}) -- ({sqrt(2)/2},{sqrt(2)/2}); % pi/4
+                                \draw[color=blue,thick] ({-sqrt(2)/2},{sqrt(2)/2}) -- ({sqrt(2)/2},{-sqrt(2)/2}); % -pi/4
+                                %
+                                \draw[color=blue, thick] ({-1/2},{-sqrt(3) / 2}) -- ({1/2}, {sqrt(3) / 2}); % pi/3
+                                \draw[color=blue, thick] ({-1/2}, {sqrt(3) / 2}) -- ({1/2}, {-sqrt(3) / 2}); % -pi/3
+                                %
+                                \draw[color=blue, thick] (0, -1) -- (0, 1);
+                                \draw[color=blue,thick] (-1, 0) -- (1, 0);
+                                %Quadrant I
+                                \filldraw[black] ({sqrt(3) / 2}, {1/2}) circle (2pt) node at ({(sqrt(3) / 2) + 0.15}, {(1/2) + 0.15}) {$-\frac{11\pi}{6}$};
+                                \filldraw[black] ({sqrt(2)/2}, {sqrt(2)/2}) circle (2pt) node at ({(sqrt(2)/2) + 0.15}, {(sqrt(2)/2) + 0.15}) {$-\frac{7\pi}{4}$};
+                                \filldraw[black] ({1/2}, {sqrt(3) / 2}) circle (2pt) node at ({(1/2) + 0.15}, {(sqrt(3) / 2) + 0.15}) {$-\frac{5\pi}{3}$};
+                                %Quadrant II
+                                \filldraw[black] ({-sqrt(3) / 2}, {1/2}) circle (2pt) node at ({(-sqrt(3) / 2) - 0.15}, {(1/2) + 0.15}) {$-\frac{7\pi}{6}$};
+                                \filldraw[black] ({-sqrt(2)/2}, {sqrt(2)/2}) circle (2pt) node at ({(-sqrt(2)/2) - 0.15}, {(sqrt(2)/2) + 0.15}) {$-\frac{5\pi}{4}$};
+                                \filldraw[black] ({-1/2}, {sqrt(3) / 2}) circle (2pt) node at ({(-1/2) - 0.15}, {(sqrt(3) / 2) + 0.15}) {$-\frac{4\pi}{3}$};
+                                %Quadrant III
+                                \filldraw[black] ({-sqrt(3) / 2}, {-1/2}) circle (2pt) node at ({(-sqrt(3) / 2) - 0.15}, {(-1/2) - 0.15}) {$-\frac{5\pi}{6}$};
+                                \filldraw[black] ({-sqrt(2)/2}, {-sqrt(2)/2}) circle (2pt) node at ({(-sqrt(2)/2) - 0.15}, {(-sqrt(2)/2) - 0.15}) {$-\frac{3\pi}{4}$};
+                                \filldraw[black] ({-1/2}, {-sqrt(3) / 2}) circle (2pt) node at ({(-1/2) - 0.15}, {(-sqrt(3) / 2) - 0.15}) {$-\frac{2\pi}{3}$};
+                                %QUadrant IV
+                                \filldraw[black] ({sqrt(3) / 2}, {-1/2}) circle (2pt) node at ({(sqrt(3) / 2) + 0.15}, {(-1/2) - 0.15}) {$-\frac{\pi}{6}$};
+                                \filldraw[black] ({sqrt(2)/2}, {-sqrt(2)/2}) circle (2pt) node at ({(sqrt(2)/2) + 0.15}, {(-sqrt(2)/2) - 0.15}) {$-\frac{\pi}{4}$};
+                                \filldraw[black] ({1/2}, {-sqrt(3) / 2}) circle (2pt) node at ({(1/2) + 0.15}, {(-sqrt(3) / 2) - 0.15}) {$-\frac{\pi}{3}$};
+                                %Points on Axis
+                                \filldraw[black] (1,0) circle (2pt) node[font=\scriptsize] at ({0.65},0.1) {$0$ \& $-2\pi$};
+                                \filldraw[black] (-1,0) circle (2pt) node at (-1.15,0.1) {$-\pi$};
+                                \filldraw[black] (0,1) circle (2pt) node at (0.1,1.15) {$-\frac{3\pi}{2}$};
+                                \filldraw[black] (0,-1) circle (2pt) node at (0.1,-1.15) {$-\frac{\pi}{2}$};
+                        \end{axis}
+                \end{tikzpicture}
+                \label{fig:NegativeUnitCircle}
+        \end{minipage}
+        \begin{minipage}[c]{0.54\linewidth}
+                \begin{tabular}{ c | c | c | c }
+                        Angle & Point & Angle & Point\\
+                        \hline
+                        $-\frac{\pi}{6}$ & $\left(\frac{\sqrt{3}}{2}, -\frac{1}{2} \right)$ 
+                        & $-\frac{7\pi}{6}$ & $\left(\frac{-\sqrt{3}}{2}, \frac{1}{2} \right)$ \\
+                        \hline
+                        $-\frac{\pi}{4}$ & $\left(\frac{\sqrt{2}}{2}, -\frac{\sqrt{2}}{2} \right)$ 
+                        & $-\frac{5\pi}{4}$ & $\left(\frac{-\sqrt{2}}{2}, \frac{\sqrt{2}}{2} \right)$ \\
+                        \hline
+                        $-\frac{\pi}{3}$ & $\left(\frac{1}{2}, -\frac{\sqrt{3}}{2} \right)$ 
+                        & $-\frac{4\pi}{3}$ & $\left(-\frac{1}{2}, \frac{\sqrt{3}}{2} \right)$ \\
+                        \hline
+                        $-\frac{\pi}{2}$ & $\left(0, -1 \right)$ 
+                        & $-\frac{3\pi}{2}$ & $\left(0, 1 \right)$ \\
+                        \hline
+                        $-\frac{2\pi}{3}$ & $\left(-\frac{1}{2}, -\frac{\sqrt{3}}{2} \right)$ 
+                        & $-\frac{5\pi}{3}$ & $\left(\frac{1}{2}, \frac{\sqrt{3}}{2} \right)$ \\
+                        \hline
+                        $-\frac{3\pi}{4}$ & $\left(-\frac{\sqrt{2}}{2}, -\frac{\sqrt{2}}{2} \right)$ 
+                        & $-\frac{7\pi}{4}$ & $\left(\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2} \right)$ \\
+                        \hline
+                        $-\frac{5\pi}{6}$ & $\left(-\frac{\sqrt{3}}{2}, -\frac{1}{2} \right)$ 
+                        & $-\frac{11\pi}{6}$ & $\left(\frac{\sqrt{3}}{2}, \frac{1}{2} \right)$ \\
+                        \hline
+                        $-\pi$ & $\left(-1, 0 \right)$ & 
+                        $0$ \& $-2\pi$ & $\left(1, 0 \right)$ \\
+                \end{tabular}
+        \end{minipage}
+\end{center}
+
+\section{Positive/Negative Conversation}
+
+Take some time to look at the positive and negative unit circles. Try to see if you can find anything that relates the positive and negative angles. Take note of anything you notice are similar or different.
+
+When you're done with that, try looking at the problem below \emph{without} looking at the unit circle. Once you have your answers (or if you're having trouble with it) continue to the next page for a method on relating the positive and negative angles and the solution to the problem.
+
+\begin{problem}
+        Write an equivalent negative angle for each of the positive angles below:
+        \begin{enumerate}
+                \item $\frac{3\pi}{4}$
+                \item $\frac{3\pi}{2}$
+                \item $\frac{11\pi}{6}$
+        \end{enumerate}
+\end{problem}
+\clearpage
+\begin{solution}
+        When moving from positive angles to negative angles, \textbf{subtract} $2\pi$ from the positive angle. Here's what that would look like for the three angles in the problem:
+        \begin{align*}
+                \frac{3\pi}{4} - 2\pi &= \frac{3\pi}{4} - \frac{8\pi}{4} & 
+                \frac{3\pi}{2} - 2\pi &= \frac{3\pi}{2} - \frac{4\pi}{2} &
+                \frac{11\pi}{6} - 2\pi &= \frac{11\pi}{6} - \frac{12\pi}{6} \\
+                %
+                &= \frac{(3 - 8) \cdot \pi}{4} & 
+                &= \frac{(3 - 4) \cdot \pi}{2} &
+                &= \frac{(11 - 12) \cdot \pi}{6} \\
+                %
+                &= -\frac{5\pi}{4} &
+                &= -\frac{\pi}{2} &
+                &= -\frac{\pi}{6}
+        \end{align*}
+        \begin{enumerate}
+                \item $\frac{3\pi}{4}\,rad = -\frac{5\pi}{4}\,rad$
+                \item $\frac{3\pi}{2}\,rad = -\frac{\pi}{2}\,rad$
+                \item $\frac{11\pi}{6}\,rad = -\frac{\pi}{6}\,rad$
+        \end{enumerate}
+        Conversely, when moving from negative angles to positive angles, \textbf{add} $2\pi$ to the negative angle.
+        \begin{align*}
+                -\frac{5\pi}{4} + 2\pi &= \frac{8\pi}{4} - \frac{5\pi}{4} & 
+                -\frac{\pi}{2} + 2\pi &=  \frac{4\pi}{2} - \frac{\pi}{2} &
+                -\frac{\pi}{6} + 2\pi &=  \frac{12\pi}{6} -\frac{\pi}{6} \\
+                %
+                &= \frac{(8 - 5) \cdot \pi}{4} & 
+                &= \frac{(4 - 1) \cdot \pi}{2} &
+                &= \frac{(12 - 1) \cdot \pi}{6} \\
+                %
+                &= \frac{3\pi}{4} &
+                &= \frac{3\pi}{2} &
+                &= \frac{11\pi}{6}
+        \end{align*}
+        \emph{(Notice that I swapped the terms in the first step (e.g. $\frac{8\pi}{4} - \frac{5\pi}{4}$ instead of $-\frac{5\pi}{4} + \frac{8\pi}{4}$). This was to avoid the dangling negative, which makes the solution cleaner.)}
+\end{solution}
+
+Now that you have the solution for the previous problems, try solving these two. See if you can decipher the logic of the previous solution and apply it here. When you have an answer or run into trouble, continue to the next page for the solution and explanation.
+\begin{problem}
+        \begin{enumerate}
+                \item Find an equivalent negative angle for $\frac{35\pi}{6}$.
+                \item Find an equivalent positive angle for $-\frac{13\pi}{4}$.
+        \end{enumerate}
+\end{problem}
+\clearpage
+You may have tried adding $2\pi$ to the negative angle, subtracting $2\pi$ from the positive angle, and excepting to flip the sign. However, for these angles, that approach does not work. That is because $\frac{35\pi}{6}$ is greater than $2\pi$ and $-\frac{13\pi}{6}$ is less than $-2\pi$. This is easily solvable, though, by continuing to add or subtract $2\pi$.
+\begin{solution}
+        The first angle, $\frac{35\pi}{6}$, is positive, so subtract $2\pi$ until the sign changes. To avoid the work of the previous question, I'll first convert $2\pi$ into a fraction with a denominator of $6$.
+        \[
+                2\pi \cdot \frac{6}{6} = \frac{2\pi}{1} \cdot \frac{6}{6} = \frac{12\pi}{6}
+        \]
+        The numerator of this fraction is $12$. Now, we can find the multiple of $12$ that, when subtracted from $35$, results in a negative number.
+        \begin{align*}
+                12 \times 2 &= 24 && \text{(too low)} \\
+                12 \times 3 &= 36 && \text{(good)}
+        \end{align*}
+        Now, we'll subtract. $35 - 36 = -1$, so the final answer is $-\frac{\pi}{6}$.
+
+        The second angle is negative and, like before, simply adding $2\pi$ won't work. We'll use the same procedure as the previous angle to solve.
+
+        $2\pi$ as a fraction with a denominator of $4$ is $\frac{8\pi}{4}$. 
+        
+        Now, we need to find a multiple of $8$ that, when added to the angle, makes it positive.
+        \begin{align*}
+                8 \times 1 &= 8 && \text{(too low)} \\
+                8 \times 2 &= 16 && \text{(good)}
+        \end{align*}
+        Doing $-13 + 16$ gives $3$, so the final answer is $\frac{3\pi}{4}$.
+\end{solution}
+\clearpage
+\subsection{The Logic Behind Adding/Subtracting $2\pi$}
+
+If we start at a point on the unit circle and travel exactly once around it, we'll land exactly where we started. One revolution on the unit circle is exactly $2\pi$ units. So, when we add or subtract $2\pi$, we're essentially going exactly once around the circle, starting and stopping on exactly same point. The only difference is that the new point has a different name (e.g. $\frac{\pi}{2}$ versus $-\frac{3\pi}{2}$).
+
+When the angle in radians is larger than $2\pi$ or less than $-2\pi$, we can continue adding or subtracting $2\pi$. Each time we add or subtract $2\pi$, we travel exactly once around the unit circle, landing on the same point as we started. If we start on $\frac{5\pi}{2}$, going once around the circle (subtracting $2\pi$) lands us on $\frac{\pi}{2}$. If we go around the circle again, we land on $-\frac{3\pi}{2}$. Conversely, we could go around the unit circle in the opposite direction (adding $2\pi$) and reach another, equivalent point with a different name ($\frac{5\pi}{2} + 2\pi = \frac{9\pi}{2}$).
+
+This logic also works for angles in degrees. Going around a circle exactly once means $360\degree$ were traveled. Therefore, adding or subtracting $360$ to an angle in degrees lands us on the exact same point, but with a different name (e.g. on the unit circle, $-720\degree$, $-360\degree$, $0\degree$, $360\degree$, and $720\degree$ are in the same place).

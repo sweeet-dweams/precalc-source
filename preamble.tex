@@ -7,6 +7,8 @@
 \usepackage{caption}
 \usepackage{wrapfig}
 
+\usepackage{xr}
+
 \usepackage{fvextra} % Replaces \usepackage{fancyvrb}
 
 \fvset{
@@ -42,6 +44,8 @@
 \usepackage{tcolorbox}
 \tcbuselibrary{breakable, theorems, skins} % Used for theorem environments.
 
+\usepackage{hyperref} % For Custom References
+
 % Define environments with a rule and a bold heading
 % \newenvironment{definition}[1][]{%
 %     \par\medskip
@@ -65,10 +69,14 @@
 %     \noindent\hrule\medskip
 % }
 
+\newcounter{solution}
+\renewcommand{\thesolution}{\arabic{solution}} % or \thesection.\arabic{solution}
+
 \newenvironment{solution}[1][]{%
     \par\medskip
     \Needspace{3\baselineskip}%  require at least 3 lines of space
     \noindent\hrule\medskip
+    \refstepcounter{solution}%                  <-- makes \label work
     \noindent\textbf{Solution. }%
     \ignorespaces
 }{%
