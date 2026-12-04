@@ -1,14 +1,25 @@
-\documentclass[openany]{book}
+\documentclass[openany, 12pt]{book}
 \input{preamble.tex}
 \begin{document}
 \maketitle
+
+\frontmatter
 \tableofcontents
 \input{Misc/introduction}
 \input{Misc/diagnostic}
+
+\mainmatter
+
+%-------------------------------------------------------
+% FUNCTIONS (PART I)
+%-------------------------------------------------------
+
 \input{functions/functionsIntro}
 
-% ------------- ASYMPTOTES ---------------------
 \input{functions/domainAndRange}
+
+% ------------- ASYMPTOTES ---------------------
+
 \input{functions/Asymptotes/Asymp}
 \input{functions/Asymptotes/VAsymp}
 \input{functions/Asymptotes/HAsymp}
@@ -58,5 +69,6 @@
 %
 \input{"trig/Special Triangles/Special Triangles.tex"} % Special Triangles
 \input{trig/Unit Circle/Unit Circle.tex} % Unit Circle
-\input{trig/Reciprocal Functions/recip_funcs.tex} % Reciprocal Functions
+% \input{trig/Reciprocal Functions/recip_funcs.tex} % Reciprocal Functions
+\input{Reciporical Functions Retry/reciprocals.tex}
 \end{document}

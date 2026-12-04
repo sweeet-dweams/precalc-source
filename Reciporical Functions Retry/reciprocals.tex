@@ -1,0 +1,180 @@
+\chapter{Reciprocal Functions}
+\vspace{-2em}
+The reciprocal functions, secant, cosecant, and cotangent, are defined as the reciprocals of cosine, sine, and tangent respectively. That is,
+\begin{center}
+\begin{minipage}{0.6\linewidth}
+    \[
+    \begin{aligned}
+        \sec(\theta) = \frac{1}{\cos(\theta)}
+        \quad \csc(\theta) &= \frac{1}{\sin(\theta)} \\
+        \cot(\theta) = \frac{\cos(\theta)}{\sin(\theta)}
+    \end{aligned}
+    \]
+\end{minipage}
+% \hfill
+\begin{minipage}{0.35\linewidth}
+    \begin{tcolorbox}[
+        colback=red!10!white,
+        colframe=red!75!black,
+        width=\linewidth,
+        fontupper=\fontsize{7pt}{8pt}\selectfont,
+        halign=flush center,
+        title=\textbf{Important Note},
+        fonttitle=\fontsize{10pt}{10pt}\selectfont,
+        halign title=center
+    ]
+        $\sin^{-1}(\theta)$ is not valid for a reciprocal. This represents inverse functions, which will be covered later. Instead, use $\sin(\theta)^{-1}$ or, more cleanly, $\left(\sin(\theta) \right)^{-1}$.
+    \end{tcolorbox}
+\end{minipage}
+\end{center}
+
+These reciprocal functions will come in handy later when I introduce trigonometric identities, and will appear in future calculus courses (e.g. trigonometric substitution in Calculus II/Calculus BC). This chapter will cover
+\begin{enumerate}
+    \item Domain and Range of the reciprocal functions.
+    \item Asymptotes of the reciprocal functions.
+    \item Period and Frequency of the reciprocal functions.
+\end{enumerate}
+\clearpage
+\section{Secant and Cosecant}
+I decided to group the secant and cosecant functions together because they have a lot in common. Before beginning, it may be helpful to see the graph of both functions.
+\begin{center}
+    \begin{minipage}{0.48\linewidth}
+        \begin{center}
+            \captionof*{figure}{Secant Function}
+            \vspace{-1em}
+            \begin{tikzpicture}
+                \begin{axis} [%
+                        grid = both, axis lines = middle,
+                        xmin = -2 * pi - 0.1, xmax = 2 * pi + 0.1,
+                        ymin = -3, ymax = 3,
+                        restrict y to domain = -100:100,
+                        xtick = {
+                            -2 * pi, -1 * pi, 0,
+                            pi, 2 * pi%
+                        },
+                        xticklabels = {
+                            $-2\pi$, $-\pi$, $0$,
+                            $\pi$, $2\pi$%
+                        },
+                        ytick distance = 1,
+                        width=\linewidth, height=\linewidth%
+                ]
+                \addplot[blue, thick, domain={-2*pi+0.05}:{-pi-0.05}] {1/cos(deg(x))};
+                \addplot[blue, thick, domain={-pi+0.05}:{-0.05}]      {1/cos(deg(x))};
+                \addplot[blue, thick, domain={0.05}:{pi-0.05}]        {1/cos(deg(x))};
+                \addplot[blue, thick, domain={pi+0.05}:{2*pi-0.05}]   {1/cos(deg(x))};
+                \end{axis}
+            \end{tikzpicture}
+        \end{center}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\linewidth}
+            \begin{center}
+                \captionof*{figure}{Cosecant Function}
+                \vspace{-1em}
+                \begin{tikzpicture}
+                    \begin{axis} [%
+                            grid = both, axis lines = middle,
+                            xmin = -2 * pi - 0.1, xmax = 2 * pi + 0.1,
+                            ymin = -3, ymax = 3,
+                            restrict y to domain = -100:100,
+                            xtick = {
+                                    -2 * pi, -1 * pi, 0,
+                                    pi, 2 * pi%
+                            },
+                            xticklabels = {
+                                    $-2\pi$, $-\pi$, $0$,
+                                    $\pi$, $2\pi$%
+                            },
+                            ytick distance = 1,
+                            width=\linewidth, height=\linewidth%
+                    ]
+                    \addplot[blue, thick, domain={-2*pi+0.05}:{-pi-0.05}] {1/sin(deg(x))};
+                    \addplot[blue, thick, domain={-pi+0.05}:{-0.05}]      {1/sin(deg(x))};
+                    \addplot[blue, thick, domain={0.05}:{pi-0.05}]        {1/sin(deg(x))};
+                    \addplot[blue, thick, domain={pi+0.05}:{2*pi-0.05}]   {1/sin(deg(x))};
+                    \end{axis}
+            \end{tikzpicture}
+        \end{center}
+    \end{minipage}
+\end{center}
+\subsection{Domain}
+We can find the domain and range of these functions by looking at their definitions. 
+\[
+    \sec(\theta) = \frac{1}{\cos(\theta)} \qquad \csc(\theta) = \frac{1}{\sin(\theta)}
+\]
+Notice that both have a trigonometric function in the denominator. To find the domain of these functions, we should find for which values each of those trigonometric functions are $0$.
+
+From the earlier section on the cosine function, remember that $\cos(\theta) = 0$ when $\theta = \frac{\pi(2n+1)}{2}$ for $n \in \Z$. Also remember from the section on the sine function that $\sin(\theta) = 0$ when $\theta = n\pi$ for $n \in \Z$.
+
+Therefore, the secant function has domain restrictions for $\theta = \frac{\pi(2n+1)}{2}$ and the cosecant function has domain restrictions for $\theta = n\pi$.
+\clearpage
+\subsection{Range}
+We can now use the domain restrictions to find the range. The method we used in prior sections to find the range is to plug values into functions that are extremely close to the domain restrictions.
+
+Beginning with the secant function, we'll select $n = 0$,
+\[
+    \theta = \frac{\pi(2n + 1)}{2} = \frac{\pi}{2} \text{,}
+\]
+and plug a value ever so slightly above and below to this into the. The values $0.49999999\pi$ and $0.50000001\pi$ should be sufficient. Plugging them in gives the following:
+\[
+    \begin{aligned}
+        \sec(0.49999999\pi) &= \frac{1}{\cos(0.49999999\pi)} \approx 31830988.57 \\
+        \sec(0.50000001\pi) &= \frac{1}{\cos(0.50000001\pi)} \approx -31830988.46
+    \end{aligned}
+\]
+Notice that values close to the domain restriction increase or decrease without bound.
+
+The same happens when values close to $n\pi$ are plugged into the cosecant function. If we once again use $n = 0$,
+\[
+    \theta = n\pi = 0 \text{,}
+\]
+we can see that plugging something like $-0.00000001$ and $0.00000001$ increases and decreases the function exponentially.
+\[
+    \begin{aligned}
+        \csc(-0.00000001) &= \frac{1}{\sin(-0.00000001)} \approx -100000000 \\
+        \csc(0.00000001) &= \frac{1}{\sin\left(0.00000001\right)} \approx 100000000
+    \end{aligned}
+\]
+\clearpage
+We can see that both functions shoot off to positive or negative infinity, but there is another limiting factor to the range. Recall that the sine and cosine functions are limited to outputs of $1$ to $-1$. Since these functions are in the denominator, it is actually impossible to get any value that is between $-1$ and $1$. Let's look at this more carefully.
+
+The maximum value for both the sine and cosine functions is $1$. Using a value of $\theta$ that achieves this for both functions gives the following:
+\[
+    \begin{aligned}
+        \sec(0) &= \frac{1}{\cos(0)} = \frac{1}{1} = 1 \\
+        \csc\left(\frac{\pi}{2} \right) &= \frac{1}{\sin\left(\frac{\pi}{2} \right)} = \frac{1}{1} = 1
+    \end{aligned}
+\]
+The minimum value for both the sine and cosine functions is $-1$. Using a value of $\theta$ that achieves this for both functions gives the following:
+\[
+    \begin{aligned}
+        \sec(\pi) &= \frac{1}{\cos(\pi)} = \frac{1}{-1} = -1 \\
+        \csc\left(\frac{3\pi}{2} \right) &= \frac{1}{\sin\left(\frac{3\pi}{2} \right)} = \frac{1}{-1} = -1
+    \end{aligned}
+\]
+Decreasing the value of the denominator would increase the output of these reciprocal functions. Combining this observation with the previous, we can say that the range for both the sine and cosine functions is $(-\infty, -1] \cup [1, \infty)$.
+\subsection{Asymptotes}
+Neither the cosecant nor secant functions have horizontal asymptotes. However, both have vertical asymptotes, and they lie directly on the domain restrictions. Remember that an asymptote is a line defined by values in the domain restriction that a function can approach, but never reach. The reason the domain restrictions are asymptotes is because both functions shoot up to $\infty$ or down to $-\infty$ when getting closer and closer to the domain restrictions, but no value is possible directly on those restrictions. Let's investigate why.
+\clearpage
+I'll again use $n = 0$ when picking a value in the domain restrictions. That means $\theta = \frac{\pi}{2}$ will be used for the secant function and $\theta = 0$ for the cosecant function.
+\begin{align*}
+    \begin{aligned}
+        \sec\left(\frac{\pi}{2} \right) &= \frac{1}{\cos\left(\frac{1}{2} \right)} \\
+        &= \frac{1}{0} \longleftarrow \text{Undefined}
+    \end{aligned}
+    \begin{aligned}
+        \csc(0) &= \frac{1}{\sin(0)} \\
+        &= \frac{1}{0} \longleftarrow \text{Undefined}
+    \end{aligned}
+\end{align*}
+This proves that the function can approach a value on its domain restriction without ever reaching it. Therefore, the vertical asymptotes for the secant function are
+\[
+    \theta = \frac{\pi(2n + 1)}{2}
+\]
+and the vertical asymptotes for the cosecant function are
+\[
+    \theta = n\pi
+\]
+where $n$ is any integer (i.e. $n \in \Z$).
+\subsection{Period and Frequency}

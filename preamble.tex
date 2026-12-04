@@ -1,28 +1,24 @@
 \usepackage{graphicx} % Required for inserting images
 \usepackage{amsmath, amssymb, amsthm} % Used for geneal math stuff.
 \usepackage{hyperref} % Used for Desmos Links
-\usepackage{needspace} % Used for formatting the envirnments.
+\usepackage{needspace} % Used for formatting the environments.
 \usepackage{gensymb} % Used for the degree symbol
+\usepackage{mathtools}
+\usepackage{siunitx}
 
 \usepackage{caption}
-\usepackage{wrapfig}
+% \usepackage{wrapfig}
+\usepackage{wrapstuff}
 
 \usepackage{xr}
 
-\usepackage{fvextra} % Replaces \usepackage{fancyvrb}
-
-\fvset{
-    breaklines=true,
-    breakanywhere=true,
-    fontsize=\small
+\usepackage{geometry}
+\geometry{
+    top=1in,
+    bottom=1in,
+    left=1in,
+    right=1in
 }
-
-% Currently Unused Packages
-% \usepackage{geometry}
-% \usepackage{enumitem}
-% \usepackage{mathtools}
-% \usepackage{empheq}
-
 
 \usepackage{parskip} % Used for paragraph spacing.
 \setlength{\parskip}{1em} % Adds one "line" of space between paragraphs
@@ -30,44 +26,21 @@
 \usepackage{titlesec}
 \titlespacing{\section}{0pt}{3pt}{3pt}
 \titlespacing{\subsection}{0pt}{3pt}{3pt}
+
 \raggedbottom
 
-%Used for ling spacing.
+
+%Used for line spacing.
 \usepackage{setspace}
 \onehalfspacing
 
 % Used for the graphs
 \usepackage{xcolor} % Line colors
 \usepackage{pgfplots} % The plots
-\pgfplotsset{compat=1.18} %Not sure what this is.
+\pgfplotsset{compat=1.18} % Version of the plot
 
 \usepackage{tcolorbox}
 \tcbuselibrary{breakable, theorems, skins} % Used for theorem environments.
-
-\usepackage{hyperref} % For Custom References
-
-% Define environments with a rule and a bold heading
-% \newenvironment{definition}[1][]{%
-%     \par\medskip
-%     \Needspace{3\baselineskip}%  require at least 3 lines of space
-%     \noindent\hrule\medskip
-%     \noindent\textbf{Definition. }%  (optional: #1)
-%     \ignorespaces
-% }{%
-%     \par\medskip
-%     \noindent\hrule\medskip
-% }
-
-% \newenvironment{problem}[1][]{%
-%     \par\medskip
-%     \Needspace{3\baselineskip}%  require at least 3 lines of space
-%     \noindent\hrule\medskip
-%     \noindent\textbf{Problem. }%
-%     \ignorespaces
-% }{%
-%     \par\medskip
-%     \noindent\hrule\medskip
-% }
 
 \newcounter{solution}
 \renewcommand{\thesolution}{\arabic{solution}} % or \thesection.\arabic{solution}
@@ -76,7 +49,7 @@
     \par\medskip
     \Needspace{3\baselineskip}%  require at least 3 lines of space
     \noindent\hrule\medskip
-    \refstepcounter{solution}%                  <-- makes \label work
+    \refstepcounter{solution}%    <-- makes \label work
     \noindent\textbf{Solution. }%
     \ignorespaces
 }{%
@@ -86,5 +59,13 @@
 
 \input{colorbox.tex}
 
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+
+\renewcommand{\cleardoublepage}{\clearpage}
+
+% \hyphenpenalty=10000
+% \exhyphenpenalty=10000
+
 \title{Pre-Calculus Supplementary Resource First Edition}
-\author{Placeholder Name}
+\author{Hagop Pilavian}

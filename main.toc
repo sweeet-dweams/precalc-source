@@ -1,64 +1,67 @@
-\contentsline {part}{I\hspace {1em}Functions}{14}{part.1}%
-\contentsline {chapter}{\numberline {1}Domain and Range}{16}{chapter.1}%
-\contentsline {section}{\numberline {1.1}Asymptotes}{18}{section.1.1}%
-\contentsline {subsection}{\numberline {1.1.1}Vertical Asymptotes}{21}{subsection.1.1.1}%
-\contentsline {subsection}{\numberline {1.1.2}Horizontal Asymptotes}{24}{subsection.1.1.2}%
-\contentsline {subsection}{\numberline {1.1.3}Polynomial Asymptotes}{27}{subsection.1.1.3}%
-\contentsline {chapter}{\numberline {2}Transformations}{31}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Vertical Shifts}{32}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Vertical Stretches}{33}{section.2.2}%
-\contentsline {subsection}{\numberline {2.2.1}Vertical Reflection}{34}{subsection.2.2.1}%
-\contentsline {section}{\numberline {2.3}Horizontal Shifts}{35}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Horizontal Stretching}{37}{section.2.4}%
-\contentsline {subsection}{\numberline {2.4.1}Horizontal Reflections}{39}{subsection.2.4.1}%
-\contentsline {section}{\numberline {2.5}Practice Problems}{40}{section.2.5}%
-\contentsline {chapter}{\numberline {3}Arithmetic with Functions}{44}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Function Addition}{45}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Function Subtraction}{47}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Function Multiplication}{50}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Function Division}{54}{section.3.4}%
-\contentsline {chapter}{\numberline {4}Composite Functions}{60}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Notation For Function Notation}{60}{section.4.1}%
-\contentsline {section}{\numberline {4.2}What Is A Composite Function}{61}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Domain Restrictions}{63}{section.4.3}%
-\contentsline {chapter}{\numberline {5}Inverse Functions}{69}{chapter.5}%
-\contentsline {chapter}{\numberline {6}Piecewise Functions}{78}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Describing Piecewise Functions}{79}{section.6.1}%
-\contentsline {section}{\numberline {6.2}Example with Piecewise Functions}{80}{section.6.2}%
-\contentsline {subsection}{\numberline {6.2.1}Potential Trap}{81}{subsection.6.2.1}%
-\contentsline {subsection}{\numberline {6.2.2}The Correct Way To Do It}{83}{subsection.6.2.2}%
-\contentsline {section}{\numberline {6.3}Jump Discontinuity}{84}{section.6.3}%
-\contentsline {section}{\numberline {6.4}Removable Discontinuity}{86}{section.6.4}%
-\contentsline {part}{II\hspace {1em}Trigonometry}{88}{part.2}%
-\contentsline {chapter}{\numberline {7}Radians And Degrees}{90}{chapter.7}%
-\contentsline {section}{\numberline {7.1}Getting Measurements}{91}{section.7.1}%
-\contentsline {section}{\numberline {7.2}Radian As A Unit Of Measurement}{92}{section.7.2}%
-\contentsline {subsection}{\numberline {7.2.1}Why a Radius of 1?}{94}{subsection.7.2.1}%
-\contentsline {section}{\numberline {7.3}Converting Between Degrees and Radians}{95}{section.7.3}%
-\contentsline {chapter}{\numberline {8}Basic Trigonometric Functions}{98}{chapter.8}%
-\contentsline {section}{\numberline {8.1}The Sine Function}{99}{section.8.1}%
-\contentsline {section}{\numberline {8.2}The Cosine Function}{100}{section.8.2}%
-\contentsline {section}{\numberline {8.3}The Tangent Function}{102}{section.8.3}%
-\contentsline {chapter}{\numberline {9}Properties of Trigonometric Functions}{105}{chapter.9}%
-\contentsline {section}{\numberline {9.1}Period For The Sine and Cosine Functions}{105}{section.9.1}%
-\contentsline {section}{\numberline {9.2}Properties Of The Tangent Function}{110}{section.9.2}%
-\contentsline {section}{\numberline {9.3}Frequency}{112}{section.9.3}%
-\contentsline {chapter}{\numberline {10}Special Triangles}{114}{chapter.10}%
-\contentsline {section}{\numberline {10.1}The 30-60-90 Triangle}{114}{section.10.1}%
-\contentsline {section}{\numberline {10.2}The 45-45-90 Triangle}{115}{section.10.2}%
-\contentsline {chapter}{\numberline {11}Unit Circle}{121}{chapter.11}%
-\contentsline {section}{\numberline {11.1}What Is The Unit Circle?}{122}{section.11.1}%
-\contentsline {section}{\numberline {11.2}Relating Special Triangles to the Unit Circle}{123}{section.11.2}%
-\contentsline {subsection}{\numberline {11.2.1}The $45$-$45$-$90$}{123}{subsection.11.2.1}%
-\contentsline {subsection}{\numberline {11.2.2}The $30$-$60$-$90$}{123}{subsection.11.2.2}%
-\contentsline {section}{\numberline {11.3}Memorizing The Circle}{124}{section.11.3}%
-\contentsline {section}{\numberline {11.4}Negative Angles}{125}{section.11.4}%
-\contentsline {section}{\numberline {11.5}Positive/Negative Conversation}{125}{section.11.5}%
-\contentsline {subsection}{\numberline {11.5.1}The Logic Behind Adding/Subtracting $2\pi $}{128}{subsection.11.5.1}%
-\contentsline {section}{\numberline {11.6}The Unit Circle and Trig Functions}{128}{section.11.6}%
-\contentsline {chapter}{\numberline {12}The Reciprocal Functions}{129}{chapter.12}%
-\contentsline {section}{\numberline {12.1}The Cosecant Function}{130}{section.12.1}%
-\contentsline {subsection}{\numberline {12.1.1}Domain of the Cosecant Function}{130}{subsection.12.1.1}%
-\contentsline {subsection}{\numberline {12.1.2}Range of the Cosecant Function}{131}{subsection.12.1.2}%
-\contentsline {subsection}{\numberline {12.1.3}Asymptotes of the Cosecant}{131}{subsection.12.1.3}%
-\contentsline {subsection}{\numberline {12.1.4}Period and Frequency of the Cosecant Function}{133}{subsection.12.1.4}%
+\contentsline {part}{I\hspace {1em}Functions}{1}{part.1}%
+\contentsline {part}{II\hspace {1em}Functions}{3}{part.2}%
+\contentsline {chapter}{\numberline {1}Domain and Range}{4}{chapter.1}%
+\contentsline {section}{\numberline {1.1}What is a Domain?}{4}{section.1.1}%
+\contentsline {section}{\numberline {1.2}What is a Range?}{5}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Asymptotes}{5}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Vertical Asymptotes}{8}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Horizontal Asymptotes}{11}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Polynomial Asymptotes}{14}{subsection.1.3.3}%
+\contentsline {chapter}{\numberline {2}Transformations}{18}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Vertical Shifts}{19}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Vertical Stretches}{20}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Vertical Reflection}{21}{subsection.2.2.1}%
+\contentsline {section}{\numberline {2.3}Horizontal Shifts}{22}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Horizontal Stretching}{24}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Horizontal Reflections}{26}{subsection.2.4.1}%
+\contentsline {section}{\numberline {2.5}Practice Problems}{27}{section.2.5}%
+\contentsline {chapter}{\numberline {3}Arithmetic with Functions}{31}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Function Addition}{32}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Function Subtraction}{34}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Function Multiplication}{37}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Function Division}{41}{section.3.4}%
+\contentsline {chapter}{\numberline {4}Composite Functions}{47}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Notation For Function Notation}{47}{section.4.1}%
+\contentsline {section}{\numberline {4.2}What Is A Composite Function}{48}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Domain Restrictions}{50}{section.4.3}%
+\contentsline {chapter}{\numberline {5}Inverse Functions}{56}{chapter.5}%
+\contentsline {chapter}{\numberline {6}Piecewise Functions}{65}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Describing Piecewise Functions}{66}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Example with Piecewise Functions}{67}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Potential Trap}{68}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}The Correct Way To Do It}{70}{subsection.6.2.2}%
+\contentsline {section}{\numberline {6.3}Jump Discontinuity}{71}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Removable Discontinuity}{73}{section.6.4}%
+\contentsline {part}{III\hspace {1em}Trigonometry}{75}{part.3}%
+\contentsline {chapter}{\numberline {7}Radians And Degrees}{77}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Getting Measurements}{78}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Radian As A Unit Of Measurement}{79}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Why a Radius of 1?}{81}{subsection.7.2.1}%
+\contentsline {section}{\numberline {7.3}Converting Between Degrees and Radians}{82}{section.7.3}%
+\contentsline {chapter}{\numberline {8}Basic Trigonometric Functions}{85}{chapter.8}%
+\contentsline {section}{\numberline {8.1}The Sine Function}{86}{section.8.1}%
+\contentsline {section}{\numberline {8.2}The Cosine Function}{87}{section.8.2}%
+\contentsline {section}{\numberline {8.3}The Tangent Function}{89}{section.8.3}%
+\contentsline {chapter}{\numberline {9}Properties of Trigonometric Functions}{92}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Period For The Sine and Cosine Functions}{92}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Properties Of The Tangent Function}{97}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Frequency}{99}{section.9.3}%
+\contentsline {chapter}{\numberline {10}Special Triangles}{101}{chapter.10}%
+\contentsline {section}{\numberline {10.1}The 30-60-90 Triangle}{101}{section.10.1}%
+\contentsline {section}{\numberline {10.2}The 45-45-90 Triangle}{102}{section.10.2}%
+\contentsline {chapter}{\numberline {11}Unit Circle}{108}{chapter.11}%
+\contentsline {section}{\numberline {11.1}What Is The Unit Circle?}{108}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Relating Special Triangles to the Unit Circle}{110}{section.11.2}%
+\contentsline {subsection}{\numberline {11.2.1}The $45$-$45$-$90$}{110}{subsection.11.2.1}%
+\contentsline {subsection}{\numberline {11.2.2}The $30$-$60$-$90$}{110}{subsection.11.2.2}%
+\contentsline {section}{\numberline {11.3}Memorizing The Circle}{111}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Negative Angles}{112}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Positive/Negative Conversion}{112}{section.11.5}%
+\contentsline {subsection}{\numberline {11.5.1}The Logic Behind Adding/Subtracting $2\pi $}{115}{subsection.11.5.1}%
+\contentsline {section}{\numberline {11.6}The Unit Circle and Trig Functions}{115}{section.11.6}%
+\contentsline {chapter}{\numberline {12}Reciprocal Functions}{116}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Secant and Cosecant}{117}{section.12.1}%
+\contentsline {subsection}{\numberline {12.1.1}Domain}{117}{subsection.12.1.1}%
+\contentsline {subsection}{\numberline {12.1.2}Range}{118}{subsection.12.1.2}%
+\contentsline {subsection}{\numberline {12.1.3}Asymptotes}{119}{subsection.12.1.3}%
+\contentsline {subsection}{\numberline {12.1.4}Period and Frequency}{120}{subsection.12.1.4}%

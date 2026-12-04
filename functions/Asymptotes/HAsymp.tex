@@ -1,17 +1,17 @@
 \clearpage\subsection{Horizontal Asymptotes}
 Horizontal asymptotes are a result of the end behavior of a function as $x$ approaches $\pm \infty$. Just like with vertical asymptotes, we can solve for the range of a function and observe its behavior as it approaches the range restrictions. Conversely, we can use values from the domain that, when plugged into the function, gradually bring the function closer and closer to its range restriction.
 
-What does this mean? Take the example $g(x) = \frac{1}{x}$. Earlier in the section on asymptotes (Section \ref{section:Asymptotes}), we calculated $g(x)$ for extremely large values of $x$. As the value of $x$ increased, the output $g(x)$ decreased. In fact, it slowly got closer and closer to its domain restriction: $y \ne 0$. Let's look at some example problems.
+What does this mean? Take the example $g(x) = \frac{1}{x}$. Earlier in the section on asymptotes (Section \ref{section:Asymptotes}), we calculated $g(x)$ for extremely large values of $x$. As the value of $x$ increased, the output $g(x)$ decreased. In fact, it slowly got closer and closer to its range restriction: $y \ne 0$. Let's look at some example problems.
 
 \begin{problem}
-    For the function, $f$, defined below, find it's horizontal asymptotes.
+    For the function, $f$, defined below, find its horizontal asymptotes.
     \[
         f(x) = \frac{1}{(x - 1)(x + 3)}
     \]
 \end{problem}
 
 \begin{solution}
-    The function $f(x)$ cannot equal $0$, regardless of what the denominator is, because the numerator will \textbf{always} be $1$. Therefore, we can say that this method has a range of $y \neq 0$. To see if this is indeed a horizontal asymptote, let's plug some large values and see what happens.
+    The function $f(x)$ cannot equal $0$, regardless of what the denominator is, because the numerator will \textbf{always} be $1$. Therefore, we can say that $y = 0$ is excluded from the range. To see if this is indeed a horizontal asymptote, let's plug some large values and see what happens.
     \[
     \begin{aligned}
         f(100) &\approx 0.0000981
@@ -20,7 +20,7 @@ What does this mean? Take the example $g(x) = \frac{1}{x}$. Earlier in the secti
         f(-10000) &&\approx 0.00000001
     \end{aligned}
     \]
-    We can see that plugging large values of $x$ gets us closer and closer to our range restriction $y \neq 0$. Since that is our only range restriction, we can say that the function $f(x)$ has a horizontal asymptote of $y = 0$.
+    We can see that plugging large values of $x$ gets us closer and closer to the excluded range value $y = 0$. Since the output approaches $0$ as $x$ approaches $\pm\infty$, we can say that the function $f(x)$ has a horizontal asymptote of $y = 0$.
 
     \begin{center}
         \begin{tikzpicture}
@@ -46,7 +46,7 @@ What does this mean? Take the example $g(x) = \frac{1}{x}$. Earlier in the secti
 \end{solution}
 
 \begin{problem}
-    For the function, $g$, define below, find it's horizontal asymptotes.
+    For the function, $g$, defined below, find its horizontal asymptotes.
     \[
         g(x) = \frac{3x^2 + 5}{x^2 + 1}
     \]

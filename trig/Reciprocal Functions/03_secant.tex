@@ -1,0 +1,49 @@
+\clearpage\section{The Secant Function}
+The secant function is the reciprocal of the sine function. Let's look at the graph of the secant function in the domain $x \in [-2\pi, 2\pi]$.
+\begin{center}
+        \begin{tikzpicture}
+                \begin{axis} [%
+                        grid = both, axis lines = middle,
+                        xmin = -2 * pi - 0.1, xmax = 2 * pi + 0.1,
+                        ymin = -3, ymax = 3,
+                        restrict y to domain = -100:100,
+                        xtick = {
+                                -2 * pi, -1 * pi, 0,
+                                pi, 2 * pi%
+                        },
+                        xticklabels = {
+                                $-2\pi$, $-\pi$, $0$,
+                                $\pi$, $2\pi$%
+                        },
+                        ytick distance = 1%
+                ]
+                \addplot[blue, thick, domain={-2*pi+0.05}:{-pi-0.05}] {1/cos(deg(x))};
+                \addplot[blue, thick, domain={-pi+0.05}:{-0.05}]      {1/cos(deg(x))};
+                \addplot[blue, thick, domain={0.05}:{pi-0.05}]        {1/cos(deg(x))};
+                \addplot[blue, thick, domain={pi+0.05}:{2*pi-0.05}]   {1/cos(deg(x))};
+                \end{axis}
+        \end{tikzpicture}
+\end{center}
+\subsection{Domain, Range, and Asymptotes of the Secant}
+The similarities between the secant and cosecant functions are stark, so I will not go in as much depth when describing the properties of the secant function. They are almost identical to that of the cosecant.
+
+LIke with the cosecant function, the easiest way to understand the domain and range of the secant function is to write it in its reciprocal form:
+\[
+        \sec(x) = \frac{1}{\cos(x)} \text{.}
+\]
+Notice that this function "breaks" when $\cos(\theta) = 0$. To find the values where $x$ is not valid for the secant function, we must find which values make the cosine function equal to $0$. Recall that the roots of the cosine function, which are when the function is equal to $0$, are $n\pi$, where $n$ is an integer. With that, we have the domain of the secant function:
+\[
+        \mathrm{Domain}: x \neq n\pi \text{ where } n \in \Z \text{.}
+\]
+\clearpage
+Also recall that, when the denominator gets close to $0$, the larger the output of the secant function gets. This continue until the function hits positive or negative infinity.
+
+Since all values of $y$ are accounted for, the domain is
+\[
+        \mathrm{Range}: y \in (-\infty, \infty) \text{.}
+\]
+The fact that the function reaches positive or negative infinity when the denominator approaches $0$ also means each of those values of $n\pi$ are an asymptote. There are no horizontal asymptotes for this function, so all of the asymptotes are accounted for. Thus, the vertical asymptotes are
+\[
+        x = n\pi \text{ for } n \in \Z \text{.}
+\]
+\subsection{Period and Frequency of the Secant Function}

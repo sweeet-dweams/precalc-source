@@ -38,7 +38,7 @@ Let's look at the graph of the tangent function, but it's quite different from t
         \begin{tikzpicture}
             \begin{axis}[%
                 xlabel = {$x$}, ylabel = {$y$},
-                xmin = -1 * 0.25 * pi,, xmax = (9 * pi) / 4,
+                xmin = -1 * 0.25 * pi, xmax = (9 * pi) / 4,
                 ymin = -5, ymax = 5,
                 restrict y to domain=-10:10,
                 xtick = {
@@ -84,18 +84,18 @@ Let's look at the graph of the tangent function, but it's quite different from t
 \end{center}
 The notation $\frac{\pi(2n + 1)}{2}$ indicates that the numerator is always $\pi$ multiplied by an odd number. These values include:
 \begin{align*}
-    n = 1&: \frac{\pi}{2} \\
-    n = 2&: \frac{3\pi}{2} \\
-    n = 3&: \frac{5\pi}{2} \\
-    n = a&: \frac{\pi(2a + 1)}{2} && \text{$a$ is an arbitrarily large integer}
+    n = 0&: \frac{\pi}{2} \\
+    n = 1&: \frac{3\pi}{2} \\
+    n = 2&: \frac{5\pi}{2} \\
+    n = a&: \frac{\pi(2a + 1)}{2} && \text{$a$ is an integer}
 \end{align*}
-We could also say that $n$ is an odd integer (i.e. $1,3,5,7,\text{etc.}$) like we did in the cosine section.
+The numerator is an odd multiple of $\pi$ (i.e. $\pi,3\pi,5\pi,7\pi,\text{etc.}$).
 
 To understand why, remember that the tangent function is defined as the sine function divided by the cosine function. That means $\cos(x)$ is in the denominator.
 
 From the section on the cosine function, we know that $\cos(x)$ has zeroes when $x = \frac{\pi(2n + 1)}{2}$. As a result, tangent is not continuous/undefined at those values of $x$.
 
-As for why the function shoots up to infinity when it gets close to those $x$ values, recall what happened when we plugged smaller and smaller values into the function $g(x) = \frac{1}{x}$ back when we first covered asymptotes. The smaller the denominator got, the large the output got. For example:
+As for why the function shoots up to infinity when it gets close to those $x$ values, recall what happened when we plugged smaller and smaller values into the function $g(x) = \frac{1}{x}$ back when we first covered asymptotes. The smaller the denominator got, the larger the output got. For example:
 \begin{align*}
     g(0.000000001) &= \frac{1}{0.000000001} = 1000000000 \\
     g(-0.000000001) &= -\frac{1}{0.000000001} = -1000000000

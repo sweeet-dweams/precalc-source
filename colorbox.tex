@@ -1,60 +1,27 @@
-\newcounter{problem}                     % create the counter
-% optional: reset counter each section
-% \newcounter{problem}[section]          % uncomment if desired
-
-\newtcolorbox{problem}[1][]{
-    breakable,
-    enhanced,
-    colframe=black,
-    colback=gray!20,
-    sharp corners,
-    fonttitle=\bfseries,
-    title={Problem},         % default title with number
-    code={\refstepcounter{problem}},     % step counter at start of box
-    before skip=10pt,
-    after skip=10pt,
-    #1
+\newenvironment{problem}[1][] {
+    \begin{tcolorbox}[
+        breakable,
+        enhanced,
+        colframe=black,
+        colback=gray!20,
+        sharp corners,
+        fonttitle=\bfseries,
+        title={Problem}, #1
+    ]
+} {
+    \end{tcolorbox}
 }
 
-% Solution environment – no number
-% \newtcolorbox{solution}[1][]{
-%     breakable,
-%     enhanced,
-%     colframe=blue!100,
-%     colback=gray!20,
-%     sharp corners,
-%     fonttitle=\bfseries,
-%     title=Solution,
-%     before skip=10pt,
-%     after skip=10pt,
-%     #1
-% }
-
-% \newtcolorbox{solution}[1][]{
-%     enhanced,
-%     breakable,
-%     colframe=blue!100,
-%     colback=gray!20,
-%     sharp corners,
-%     fonttitle=\bfseries,
-%     title=Solution,                     % default title
-%     title after break={\tcbtitle\ \hfill \textit{(continued)}},
-%     before skip=10pt,
-%     after skip=10pt,
-%     oversize,
-%     #1%
-% }
-
-% Definition environment – no number
-\newtcolorbox{definition}[1][]{
-    breakable,
-    enhanced,
-    colframe=brown!100,
-    colback=brown!20,
-    sharp corners,
-    fonttitle=\bfseries,
-    title=Definition,
-    before skip=10pt,
-    after skip=10pt,
-    #1
+\newenvironment{definition}[1][] {
+    \begin{tcolorbox}[
+        breakable,
+        enhanced,
+        colframe=brown!100,
+        colback=brown!20,
+        sharp corners,
+        fonttitle=\bfseries,
+        title=\IfNoValueTF{#1}{\textbf{Definition.}}{\textbf{Definition.} #1}
+    ]
+} {
+    \end{tcolorbox}
 }
